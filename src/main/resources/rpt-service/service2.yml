@@ -1,0 +1,3 @@
+service:
+  greeting: This is from service 2
+  id: id2
